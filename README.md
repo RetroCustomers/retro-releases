@@ -10,6 +10,6 @@ Source code remains in the private `RetroCustomers/retro-platform` repository.
 
 The intended stable signed manifest will be served at:
 
-`https://retroc​ustomers.github.io/retro-releases/stable.properties`
+`https://retrocustomers.github.io/retro-releases/stable.properties`
 
 The canonical URL will be configured only after GitHub Pages publication is enabled and the signed release is verified. The manifest and its JAR must be public over HTTPS. Releases must use immutable versioned asset URLs and be published only after signature/hash checks.
